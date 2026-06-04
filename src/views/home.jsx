@@ -133,7 +133,7 @@ const Home = (props) => {
           <div className="showcase-bento">
             <div className="bento-item bento-hero">
               <img alt="AI Neural Network Visualization"
-                src="src\assets\images\ndaguard_project_cover.svg"
+                src="/images/ndaguard_project_cover.svg"
                 className="bento-img" />
               <div className="bento-overlay">
                 <div className="bento-content">
@@ -152,7 +152,7 @@ const Home = (props) => {
             </div>
             <div className="bento-item">
               <img alt="Code on Screen"
-                src="src\assets\images\client_management_cover.svg"
+                src="/images/client_management_cover.svg"
                 className="bento-img" />
               <div className="bento-overlay">
                 <div className="bento-content">
@@ -164,7 +164,7 @@ const Home = (props) => {
             </div>
             <div className="bento-item">
               <img alt="AI Chat Interface"
-                src="src\assets\images\Office Filing Activity.png"
+                src="/images/Office Filing Activity.png"
                 className="bento-img" />
               <div className="bento-overlay">
                 <div className="bento-content">
@@ -176,7 +176,7 @@ const Home = (props) => {
             </div>
             <div className="bento-item">
               <img alt="Data Engineering Pipes"
-                src="src\assets\images\Digital Credit Card on Smartphone.png"
+                src="/images/Digital Credit Card on Smartphone.png"
                 className="bento-img" />
               <div className="bento-overlay">
                 <div className="bento-content">
