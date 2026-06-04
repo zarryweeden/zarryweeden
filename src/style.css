@@ -825,17 +825,15 @@
  
 .navigation-mobile-overlay {
   inset: 0;
-  display: none;
+  display: flex;
   z-index: 1100;
   position: fixed;
-  transform: translateX(100%);
   background: var(--color-surface);
   min-height: 100vh;
   overflow-y: auto;
-  transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
   flex-direction: column;
 }
- 
+
 .navigation-overlay-header {
   top: 0;
   height: 72px;
@@ -904,11 +902,7 @@
   color: var(--color-primary);
 }
  
-.navigation-mobile-overlay.is-active {
-  display: flex;
-  transform: translateX(0);
-}
- 
+
 .navigation-overlay-link:hover {
   color: var(--color-primary);
   transform: translateX(10px);
